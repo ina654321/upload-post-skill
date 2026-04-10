@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "upload-post": {
+      "source": "Upload-Post/upload-post-skill",
+      "sourceType": "github",
+      "computedHash": "1d4dd91e1e2ef38672c59e033d40625d7c853bad45142b2087233106bf08c475"
+    }
+  }
+}
